@@ -1,0 +1,132 @@
+body {
+
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #0f172a;
+
+  color: #f8fafc;
+
+}
+
+
+header {
+
+  background: #1e293b;
+
+  padding: 16px 24px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+
+header h1 {
+
+  font-size: 20px;
+
+  margin: 0;
+
+}
+
+
+#weather {
+
+  font-size: 14px;
+
+}
+
+
+main {
+
+  display: grid;
+
+  grid-template-columns: 2fr 1fr;
+
+  gap: 16px;
+
+  padding: 16px;
+
+}
+
+
+.panel {
+
+  background: #1e293b;
+
+  border-radius: 12px;
+
+  padding: 16px;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+
+}
+
+
+.panel h2 {
+
+  margin-top: 0;
+
+  font-size: 18px;
+
+  border-bottom: 1px solid #334155;
+
+  padding-bottom: 8px;
+
+}
+
+
+.announcement {
+
+  margin-bottom: 12px;
+
+  padding-bottom: 12px;
+
+  border-bottom: 1px dashed #334155;
+
+}
+
+
+.announcement:last-child {
+
+  border-bottom: none;
+
+}
+
+
+.announcement h3 {
+
+  margin: 0 0 4px 0;
+
+  font-size: 16px;
+
+}
+
+
+.announcement p {
+
+  margin: 0;
+
+  font-size: 14px;
+
+  color: #cbd5f5;
+
+}
+
+
+footer {
+
+  text-align: center;
+
+  padding: 12px;
+
+  font-size: 12px;
+
+  color: #94a3b8;
+
+}

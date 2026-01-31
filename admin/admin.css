@@ -1,0 +1,266 @@
+:root {
+
+  --bg: #0f172a;
+
+  --card: #111c33;
+
+  --border: #26324a;
+
+  --text: #f8fafc;
+
+  --muted: #9aa7bd;
+
+}
+
+
+* { box-sizing: border-box; }
+
+
+body {
+
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: var(--bg);
+
+  color: var(--text);
+
+}
+
+
+.card {
+
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 14px;
+
+  padding: 16px;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,.25);
+
+}
+
+
+h1, h2 { margin: 0 0 8px 0; }
+
+
+.sub {
+
+  margin: 0 0 14px 0;
+
+  color: var(--muted);
+
+  font-size: 14px;
+
+}
+
+
+label {
+
+  display: block;
+
+  margin: 10px 0 6px;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+}
+
+
+input, textarea, select {
+
+  width: 100%;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: 1px solid var(--border);
+
+  background: #0b1224;
+
+  color: var(--text);
+
+  outline: none;
+
+}
+
+
+button {
+
+  margin-top: 12px;
+
+  padding: 10px 12px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  cursor: pointer;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-weight: 700;
+
+}
+
+
+button:hover { opacity: .95; }
+
+
+.danger { background: #ef4444; }
+
+.ghost  { background: transparent; border: 1px solid var(--border); }
+
+.hidden { display: none; }
+
+
+.msg {
+
+  margin-top: 10px;
+
+  font-size: 13px;
+
+  color: #ffd166;
+
+}
+
+
+.topbar {
+
+  padding: 16px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  align-items: center;
+
+}
+
+
+.topbar-actions {
+
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+
+}
+
+
+.link {
+
+  color: #93c5fd;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+}
+
+
+.grid {
+
+  padding: 16px;
+
+  display: grid;
+
+  gap: 16px;
+
+  grid-template-columns: 1.2fr 1fr 1fr;
+
+}
+
+
+@media (max-width: 1100px) {
+
+  .grid { grid-template-columns: 1fr; }
+
+}
+
+
+.list {
+
+  display: grid;
+
+  gap: 10px;
+
+  margin-top: 12px;
+
+}
+
+
+.item {
+
+  padding: 12px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 12px;
+
+  background: #0b1224;
+
+}
+
+
+.item h3 {
+
+  margin: 0 0 4px 0;
+
+  font-size: 15px;
+
+}
+
+
+.item p {
+
+  margin: 0 0 8px 0;
+
+  font-size: 13px;
+
+  color: #dbeafe;
+
+}
+
+
+.item small {
+
+  color: var(--muted);
+
+  display: block;
+
+  font-size: 12px;
+
+}
+
+
+.item .actions {
+
+  display: flex;
+
+  gap: 8px;
+
+  margin-top: 10px;
+
+}
+
+
+.item .actions button {
+
+  margin: 0;
+
+  padding: 8px 10px;
+
+  font-size: 12px;
+
+}

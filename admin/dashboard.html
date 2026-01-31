@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CTU Bulletin Board Admin - Dashboard</title>
+
+  <link rel="stylesheet" href="admin.css" />
+
+</head>
+
+<body>
+
+
+  <header class="topbar">
+
+    <div>
+
+      <h1>Admin Dashboard</h1>
+
+      <p class="sub">Manage Announcements & Events</p>
+
+    </div>
+
+    <div class="topbar-actions">
+
+      <a class="link" href="../display/index.html" target="_blank">Open Display</a>
+
+      <button id="logoutBtn" class="danger">Logout</button>
+
+    </div>
+
+  </header>
+
+
+  <main class="grid">
+
+
+    <!-- CREATE / EDIT FORM -->
+
+    <section class="card">
+
+      <h2 id="formTitle">Create Content</h2>
+
+
+      <form id="contentForm">
+
+        <label>Type</label>
+
+        <select id="type" required>
+
+          <option value="announcements">Announcements</option>
+
+          <option value="events">Events</option>
+
+        </select>
+
+
+        <label>Title</label>
+
+        <input type="text" id="title" placeholder="Enter title..." required />
+
+
+        <label>Content</label>
+
+        <textarea id="content" rows="4" placeholder="Enter details..." required></textarea>
+
+
+        <label>Start Date & Time</label>
+
+        <input type="datetime-local" id="startDate" required />
+
+
+        <label>End Date & Time</label>
+
+        <input type="datetime-local" id="endDate" required />
+
+
+        <div class="row">
+
+          <button type="submit" id="saveBtn">Save</button>
+
+          <button type="button" id="cancelEditBtn" class="ghost hidden">Cancel</button>
+
+        </div>
+
+
+        <p id="formMsg" class="msg"></p>
+
+      </form>
+
+    </section>
+
+
+    <!-- LISTS -->
+
+    <section class="card">
+
+      <h2>Announcements</h2>
+
+      <div id="annList" class="list"></div>
+
+    </section>
+
+
+    <section class="card">
+
+      <h2>Events & Notices</h2>
+
+      <div id="eventList" class="list"></div>
+
+    </section>
+
+
+  </main>
+
+
+  <script type="module" src="dashboard.js"></script>
+
+</body>
+
+</html>
